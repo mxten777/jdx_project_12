@@ -1,0 +1,61 @@
+/* 프리미엄 네이비-골드 테마 커스텀 CSS (Tailwind 확장)
+   - Tailwind config에서 theme.extend로 연결 권장 */
+
+:root {
+  --color-navy: #1a2233;
+  --color-gold: #ffd700;
+  --color-bg: #f8fafc;
+  --color-gray: #e5e7eb;
+  --color-white: #fff;
+  --color-danger: #e63946;
+  --color-success: #2ecc40;
+  --radius-lg: 1.25rem;
+  --shadow-premium: 0 4px 24px 0 rgba(26,34,51,0.12);
+  --font-premium: 'Pretendard', 'Inter', 'Noto Sans KR', sans-serif;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-navy);
+  font-family: var(--font-premium);
+}
+
+.premium-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-premium);
+  padding: 2rem;
+  transition: box-shadow 0.2s;
+}
+.premium-card:hover {
+  box-shadow: 0 8px 32px 0 rgba(26,34,51,0.18);
+}
+
+.premium-btn {
+  background: linear-gradient(90deg, var(--color-navy), var(--color-gold));
+  color: var(--color-white);
+  border-radius: 9999px;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  box-shadow: var(--shadow-premium);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.premium-btn:hover {
+  background: linear-gradient(90deg, var(--color-gold), var(--color-navy));
+  box-shadow: 0 8px 32px 0 rgba(26,34,51,0.18);
+}
+
+.premium-input {
+  border: 1.5px solid var(--color-navy);
+  border-radius: var(--radius-lg);
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  background: var(--color-white);
+  transition: border 0.2s;
+}
+.premium-input:focus {
+  border-color: var(--color-gold);
+  outline: none;
+}
+
+/* 기타 커스텀 유틸리티는 Tailwind config에서 추가 */
